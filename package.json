@@ -4,8 +4,8 @@
   "type": "module",
   "private": false,
   "description": "Public scene-effect plugin for deterministic trees and bushes.",
-  "main": "./dist/index.js",
-  "exports": { ".": "./dist/index.js" },
+  "main": "./dist/sandbox.js",
+  "exports": { ".": "./dist/sandbox.js" },
   "license": "MIT",
   "repository": {
     "type": "git",
