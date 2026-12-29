@@ -1,6 +1,6 @@
 {
   "name": "@artworks-studio/artworks-studio-plugin-effect-trees",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "private": false,
   "description": "Public scene-effect plugin for deterministic trees and bushes.",

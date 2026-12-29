@@ -1,5 +1,6 @@
 import {
   generateViewerEnvironmentContentCells,
+  resolveViewerEnvironmentCellSize,
   type ViewerEnvironmentAreaBounds,
   type ViewerEnvironmentAreaSpec
 } from '@carstennichte/artworks-3d-viewer-runtime/scene-effects'
@@ -110,7 +111,7 @@ function createVegetation(
     segment,
     area,
     { seed, instanceId: instance.instanceId, segmentId: context.environmentSegment?.segmentId ?? 'flat-segment' },
-    cellSize,
+    resolveViewerEnvironmentCellSize(segment, cellSize, 1800),
     qualityRatio
   )
   const items = cells.flatMap((cell, index) => {
