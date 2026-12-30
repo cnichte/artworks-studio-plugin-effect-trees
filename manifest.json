@@ -1,10 +1,10 @@
 {
   "$schema": "https://artworks.studio/schemas/plugin-manifest.json",
   "id": "artworks-studio-plugin-effect-trees",
-  "name": "Scene Trees and Bushes",
-  "version": "0.1.1",
+  "name": "Scene Trees",
+  "version": "0.2.0",
   "minAppVersion": "0.11.0",
-  "description": "Deterministic procedural trees and bushes.",
+  "description": "Deterministic procedural trees.",
   "author": "Art.Works! Studio",
   "runtime": {
     "sandbox": {
